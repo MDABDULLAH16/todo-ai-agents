@@ -1,0 +1,235 @@
+[
+  {
+    "id": "1781427563962",
+    "title": "learn javascript",
+    "status": "active",
+    "plan": {
+      "milestones": [
+        "Foundation: Understand core JavaScript concepts (variables, functions, objects, arrays) and set up development environment.",
+        "Intermediate: Master DOM manipulation, ES6+ features, and asynchronous programming (APIs, promises).",
+        "Advanced: Build and deploy a small interactive project, debug code independently, and grasp best practices."
+      ],
+      "dailyTasks": [
+        {
+          "day": 1,
+          "title": "Introduction to JavaScript & Environment Setup",
+          "description": "Learn what JavaScript is, install Node.js and a code editor, write your first script (e.g., console.log), and understand basic syntax."
+        },
+        {
+          "day": 2,
+          "title": "Variables, Data Types, and Operators",
+          "description": "Explore var/let/const, primitive types (string, number, boolean), type coercion, and arithmetic/logical operators."
+        },
+        {
+          "day": 3,
+          "title": "Control Structures (Conditionals & Loops)",
+          "description": "Master if/else, switch, for/while loops, and loop control (break/continue). Practice with small exercises."
+        },
+        {
+          "day": 4,
+          "title": "Functions and Scope",
+          "description": "Learn function declarations, expressions, arrow functions, parameters, return values, and scope (global/local)."
+        },
+        {
+          "day": 5,
+          "title": "Objects and Prototypes",
+          "description": "Understand object creation, properties/methods, prototype inheritance, and this keyword. Build simple objects."
+        },
+        {
+          "day": 6,
+          "title": "Arrays and Array Methods",
+          "description": "Work with arrays, methods like map/filter/reduce, and array iteration. Solve problems using array manipulations."
+        },
+        {
+          "day": 7,
+          "title": "DOM Manipulation & Events",
+          "description": "Select elements, modify content/styles, handle events (click, input), and create dynamic web pages."
+        },
+        {
+          "day": 8,
+          "title": "ES6+ Features (Destructuring, Spread, Modules)",
+          "description": "Learn modern syntax: destructuring, spread operator, template literals, and import/export modules."
+        },
+        {
+          "day": 9,
+          "title": "Asynchronous JavaScript (APIs, Promises)",
+          "description": "Understand callbacks, promises, async/await, and fetch data from a public API. Handle errors gracefully."
+        },
+        {
+          "day": 10,
+          "title": "Project: Interactive To-Do App & Review",
+          "description": "Build a to-do list app using DOM, arrays, and events. Debug, optimize, and deploy via GitHub Pages."
+        }
+      ],
+      "successMetrics": [
+        "Complete all daily coding exercises and mini-challenges with 80%+ accuracy.",
+        "Successfully deploy a functional JavaScript project (e.g., to-do app) by Day 10.",
+        "Pass a self-assessment quiz covering core concepts (variables, functions, DOM) with 90%+ score."
+      ],
+      "challenges": [
+        "Time management: Balancing learning with other responsibilities. Solution: Block 2-3 hours daily, use time-tracking tools.",
+        "Debugging frustration: Overcoming syntax errors and logic mistakes. Solution: Use browser DevTools, practice systematic debugging.",
+        "Conceptual overload: Grasping advanced topics like asynchronous programming. Solution: Focus on one concept at a time, use analogies (e.g., callbacks as 'to-do lists')."
+      ],
+      "motivationalApproach": "Emphasize progress over perfection. Celebrate small wins daily (e.g., 'Today I made a button change color!'). Use a visual progress tracker (e.g., checklist or habit tracker). Join online communities (Reddit, Discord) for accountability and support. Gamify learning by setting daily challenges and rewarding yourself after completing milestones. Remember: 'You don't need to know everything—just enough to start building.'"
+    },
+    "createdAt": "2026-06-14T08:59:23.963Z"
+  },
+  {
+    "id": "1781429312255",
+    "title": "learn javascript",
+    "status": "active",
+    "plan": {
+      "milestones": [
+        "Week 1: Master core JavaScript fundamentals (variables, functions, control flow, data structures)",
+        "Week 2: Build interactive web applications with DOM manipulation, event handling, and API integration"
+      ],
+      "dailyTasks": [
+        {
+          "day": 1,
+          "title": "JavaScript Basics Setup",
+          "description": "Set up coding environment (VS Code + browser console). Learn syntax, variables, data types, and basic operators. Write 10 simple programs (e.g., calculator, string manipulators)."
+        },
+        {
+          "day": 2,
+          "title": "Control Structures & Logic",
+          "description": "Master conditionals, loops, and logical operators. Create a number guessing game and a to-do list with basic functionality."
+        },
+        {
+          "day": 3,
+          "title": "Functions & Scope",
+          "description": "Understand function declarations, parameters, return values, and scope. Refactor previous projects into reusable functions. Solve 10 coding challenges on platforms like HackerRank."
+        },
+        {
+          "day": 4,
+          "title": "Arrays & Objects",
+          "description": "Manipulate arrays (map, filter, reduce) and work with objects. Build a mini inventory management system. Practice destructuring and methods."
+        },
+        {
+          "day": 5,
+          "title": "DOM Manipulation Basics",
+          "description": "Select elements, modify content/styles, and create dynamic UI. Build a simple interactive webpage (e.g., toggle buttons, dynamic lists)."
+        },
+        {
+          "day": 6,
+          "title": "Event Handling & Forms",
+          "description": "Handle clicks, input events, and form validation. Create a form with real-time validation and a dynamic image gallery."
+        },
+        {
+          "day": 7,
+          "title": "ES6+ Features Deep Dive",
+          "description": "Learn arrow functions, promises, async/await, and modules. Rewrite previous projects using modern syntax. Explore destructuring and template literals."
+        },
+        {
+          "day": 8,
+          "title": "API Integration & Async Programming",
+          "description": "Fetch data from public APIs (e.g., GitHub, Weather). Build a weather app or a GitHub user search tool. Handle errors and loading states."
+        },
+        {
+          "day": 9,
+          "title": "Debugging & Optimization",
+          "description": "Use browser dev tools for debugging. Optimize code performance. Fix bugs in previous projects and learn about memory leaks."
+        },
+        {
+          "day": 10,
+          "title": "Final Project & Review",
+          "description": "Create a portfolio-worthy project (e.g., a task manager, quiz app, or chat UI). Review all concepts and document learnings. Deploy the project online."
+        }
+      ],
+      "successMetrics": [
+        "Complete 3+ interactive projects with clean, functional code",
+        "Score 80%+ on JavaScript coding challenges (HackerRank/LeetCode)",
+        "Write 50+ lines of code daily without reference",
+        "Debug and fix errors in existing JavaScript projects",
+        "Explain core concepts (closures, hoisting, event loop) in your own words"
+      ],
+      "challenges": [
+        "Maintaining consistent daily effort under time pressure",
+        "Understanding abstract concepts like closures and asynchronous execution",
+        "Balancing theory with hands-on coding practice",
+        "Avoiding burnout with intensive daily tasks"
+      ],
+      "motivationalApproach": "Gamify progress with daily streaks and small rewards. Use spaced repetition for tough concepts. Join online communities (e.g., Reddit's r/learnjavascript) for support. Celebrate micro-wins after each project. Visualize the end goal (e.g., a portfolio project) to stay focused. Take 10-minute breaks every hour to prevent fatigue and maintain retention."
+    },
+    "createdAt": "2026-06-14T09:28:32.256Z"
+  },
+  {
+    "id": "1781432202486",
+    "title": "learn javaScript",
+    "status": "active",
+    "plan": {
+      "milestones": [
+        "Master core JavaScript syntax, variables, data types, and control structures",
+        "Understand functions, arrays, objects, and DOM manipulation basics",
+        "Build a functional interactive web application using JavaScript"
+      ],
+      "dailyTasks": [
+        {
+          "day": 1,
+          "title": "JavaScript Basics & Setup",
+          "description": "Learn JavaScript fundamentals: syntax, variables (let/const), data types (strings, numbers, booleans). Set up development environment (VS Code, browser console). Complete 5-10 basic coding exercises."
+        },
+        {
+          "day": 2,
+          "title": "Control Structures & Loops",
+          "description": "Study conditionals (if/else, switch), loops (for, while). Practice writing logic-based programs. Solve 5 problems on conditional statements and loops."
+        },
+        {
+          "day": 3,
+          "title": "Functions & Scope",
+          "description": "Understand function declarations, expressions, parameters, return values. Learn scope (global/local). Create 3 reusable functions for common tasks."
+        },
+        {
+          "day": 4,
+          "title": "Arrays & Array Methods",
+          "description": "Explore array creation, indexing, and methods (push, pop, map, filter). Complete 5 exercises manipulating arrays. Build a simple array-based calculator."
+        },
+        {
+          "day": 5,
+          "title": "Objects & Prototypes",
+          "description": "Learn object creation, properties, methods, and prototypes. Practice accessing/modifying object data. Create a small object-oriented program (e.g., a book library)."
+        },
+        {
+          "day": 6,
+          "title": "DOM Manipulation Basics",
+          "description": "Select elements using document.querySelector. Modify content (textContent, innerHTML), styles (style.property). Build a dynamic webpage that updates content on button click."
+        },
+        {
+          "day": 7,
+          "title": "Events & Interactivity",
+          "description": "Handle events (click, keypress) with addEventListener. Create interactive forms or buttons. Debug common event-related issues. Build a todo list with add/remove functionality."
+        },
+        {
+          "day": 8,
+          "title": "Asynchronous JavaScript",
+          "description": "Learn callbacks, promises, async/await. Fetch data from a public API (e.g., JSONPlaceholder). Display fetched data on a webpage. Handle loading states and errors."
+        },
+        {
+          "day": 9,
+          "title": "Project Planning & Structure",
+          "description": "Plan a small project (e.g., weather app, quiz game). Break it into components. Start coding with modular functions. Integrate DOM and async concepts learned earlier."
+        },
+        {
+          "day": 10,
+          "title": "Final Project & Review",
+          "description": "Complete the project. Refactor code for readability. Add styling (CSS). Test cross-browser compatibility. Review all concepts and identify areas for improvement."
+        }
+      ],
+      "successMetrics": [
+        "Write 10+ functions independently with correct syntax and logic",
+        "Manipulate DOM elements to create interactive webpage features",
+        "Debug JavaScript errors using browser developer tools",
+        "Complete a functional web application demonstrating core concepts",
+        "Solve 20+ coding challenges across all learned topics"
+      ],
+      "challenges": [
+        "Overwhelming syntax and concepts in short time",
+        "Difficulty grasping asynchronous programming (callbacks/promises)",
+        "Staying motivated without immediate visible results",
+        "Debugging complex issues without prior experience"
+      ],
+      "motivationalApproach": "Track daily progress with a checklist or journal. Celebrate small wins (e.g., fixing a bug, completing a challenge). Use gamification (e.g., streak counters, badges). Join online communities (Reddit, Discord) for support. Pair with a learning buddy for accountability. Focus on building something tangible early (e.g., Day 6-7) to maintain momentum. Remind yourself that consistency beats perfection."
+    },
+    "createdAt": "2026-06-14T10:16:42.486Z"
+  }
+]
